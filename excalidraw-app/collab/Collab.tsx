@@ -84,7 +84,7 @@ import {
 import {
   importUsernameFromLocalStorage,
   saveUsernameToLocalStorage,
-} from "../data/localStorage";
+} from "../data/collabUsername";
 import { resetBrowserStateVersions } from "../data/tabSync";
 
 import { collabErrorIndicatorAtom } from "./CollabError";
