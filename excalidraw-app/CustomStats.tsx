@@ -15,7 +15,7 @@ import type { UIAppState } from "@excalidraw/excalidraw/types";
 import {
   getElementsStorageSize,
   getTotalStorageSize,
-} from "./data/localStorage";
+} from "./data/storageSize";
 
 type StorageSizes = { scene: number; total: number };
 
